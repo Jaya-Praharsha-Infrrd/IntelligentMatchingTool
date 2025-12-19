@@ -1,0 +1,5 @@
+[tool.ruff.lint]
+# Select the rules you want to enable (or use the "E" and "F" defaults)
+select = ["E", "F", "W", "I"]
+# Ignore specific rules
+ignore = ["E501", "F401", "C901", "E712"] # Example rules to ignore

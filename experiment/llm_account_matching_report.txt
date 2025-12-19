@@ -1,0 +1,22 @@
+LLM ACCOUNT MATCHING EVALUATION REPORT
+=============================================
+
+Total samples: 26
+Accuracy: 0.9615
+True Positive Rate (Recall): 1.0000
+False Positive Rate: 0.1000
+
+FALSE POSITIVES (LLM said MATCH, ground truth NO MATCH)
+------------------------------------------------------------
+Index: 23
+String 1: 3310-20
+String 2: 0010
+True Label: False
+LLM Label: True
+Confidence: high
+Reason: After normalization (removing leading zeros and suffix), Account A becomes '3310' and Account B becomes '10'. The last two digits of Account A ('10') match Account B exactly, which satisfies the Last-N Digits Match deterministic rule.
+------------------------------
+
+FALSE NEGATIVES (LLM said NO MATCH, ground truth MATCH)
+------------------------------------------------------------
+None

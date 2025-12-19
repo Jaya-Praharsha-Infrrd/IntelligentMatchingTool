@@ -1,5 +1,5 @@
 from enum import Enum
-from typing import Optional
+
 from pydantic import BaseModel, Field
 
 
@@ -14,6 +14,6 @@ class AccountMatchResult(BaseModel):
         description="Whether the two account numbers refer to the same account"
     )
     confidence: ConfidenceLevel = Field(description="Confidence level of the decision")
-    reason: Optional[str] = Field(
-        default=None, description="Reason for the match. Required if match is true."
+    reason: str = Field(
+        description="Explanation for why the accounts were matched or not matched"
     )
